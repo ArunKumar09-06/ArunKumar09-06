@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+  <title id="title">Blue-violet portfolio footer</title>
+  <desc id="desc">A quiet midnight wave with cyan and violet light at the horizon.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1222"/>
+      <stop offset=".55" stop-color="#172554"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#22d3ee"/>
+      <stop offset=".52" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 40C190 110 348 108 523 57s351-72 506-16 129 54 171 42v67H0Z" fill="url(#night)"/>
+  <path d="M0 40C190 110 348 108 523 57s351-72 506-16 129 54 171 42" fill="none" stroke="url(#edge)" stroke-opacity=".7" stroke-width="2"/>
+  <circle cx="1020" cy="85" r="44" fill="#67e8f9" opacity=".05"/>
+  <circle cx="1020" cy="85" r="28" fill="none" stroke="#a78bfa" stroke-opacity=".2"/>
+</svg>

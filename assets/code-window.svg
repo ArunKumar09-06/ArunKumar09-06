@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300" role="img" aria-labelledby="title desc">
+  <title id="title">Code window illustration</title>
+  <desc id="desc">A midnight code editor illustration with JavaScript-like backend snippets.</desc>
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#111a33"/>
+      <stop offset="1" stop-color="#17152f"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="504" height="284" rx="20" fill="url(#frame)" stroke="#334155"/>
+  <path d="M8 62h504" stroke="#334155"/>
+  <circle cx="35" cy="35" r="6" fill="#fb7185"/>
+  <circle cx="57" cy="35" r="6" fill="#fbbf24"/>
+  <circle cx="79" cy="35" r="6" fill="#34d399"/>
+  <text x="112" y="40" fill="#94a3b8" font-family="Consolas,monospace" font-size="13">backend.js</text>
+  <g font-family="Consolas,monospace" font-size="15">
+    <text x="34" y="102" fill="#64748b">01</text>
+    <text x="68" y="102" fill="#c4b5fd">const</text>
+    <text x="116" y="102" fill="#e2e8f0">buildReliableSoftware</text>
+    <text x="295" y="102" fill="#67e8f9">=</text>
+    <text x="312" y="102" fill="#c4b5fd">async</text>
+    <text x="365" y="102" fill="#67e8f9">()</text>
+    <text x="382" y="102" fill="#67e8f9">=&gt;</text>
+    <text x="68" y="137" fill="#c4b5fd">await</text>
+    <text x="119" y="137" fill="#f0abfc">learn</text>
+    <text x="166" y="137" fill="#67e8f9">.</text>
+    <text x="175" y="137" fill="#e2e8f0">apply</text>
+    <text x="217" y="137" fill="#67e8f9">(</text>
+    <text x="227" y="137" fill="#a5f3fc">"real problems"</text>
+    <text x="355" y="137" fill="#67e8f9">);</text>
+    <text x="34" y="172" fill="#64748b">02</text>
+    <text x="68" y="172" fill="#c4b5fd">return</text>
+    <text x="123" y="172" fill="#e2e8f0">clear APIs</text>
+    <text x="214" y="172" fill="#67e8f9">+</text>
+    <text x="231" y="172" fill="#e2e8f0">thoughtful data</text>
+    <text x="34" y="207" fill="#64748b">03</text>
+    <text x="68" y="207" fill="#e2e8f0">};</text>
+  </g>
+  <rect x="32" y="236" width="456" height="1" fill="#334155"/>
+  <rect x="34" y="254" width="205" height="4" rx="2" fill="url(#line)" opacity=".8"/>
+  <circle cx="475" cy="256" r="4" fill="#67e8f9"/>
+</svg>

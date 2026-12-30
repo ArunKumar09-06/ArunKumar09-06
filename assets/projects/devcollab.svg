@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">DevCollab project banner</title>
+  <desc id="desc">Original abstract banner showing organization, team, project, and task relationships. This is not an application screenshot.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#10112e"/>
+      <stop offset=".55" stop-color="#21154d"/>
+      <stop offset="1" stop-color="#102b49"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="1030" cy="172" r="154" fill="#8b5cf6" opacity=".09"/>
+  <path d="M779 124h105M938 124h105M884 210h105" stroke="url(#accent)" stroke-width="3" opacity=".8"/>
+  <g fill="#171534" stroke="url(#accent)" stroke-width="2">
+    <rect x="716" y="94" width="116" height="60" rx="16"/>
+    <rect x="875" y="94" width="116" height="60" rx="16"/>
+    <rect x="1034" y="94" width="116" height="60" rx="16"/>
+    <rect x="875" y="180" width="116" height="60" rx="16"/>
+  </g>
+  <g fill="#e9d5ff" font-family="Segoe UI,Arial,sans-serif" font-size="14" text-anchor="middle">
+    <text x="774" y="130">Organization</text><text x="933" y="130">Teams</text>
+    <text x="1092" y="130">Projects</text><text x="933" y="216">Tasks</text>
+  </g>
+  <rect x="70" y="66" width="4" height="188" rx="2" fill="url(#accent)"/>
+  <text x="100" y="112" fill="#ddd6fe" font-family="Consolas,monospace" font-size="15" letter-spacing="3">MULTI-TENANT · PROJECT &amp; TEAM MANAGEMENT</text>
+  <text x="96" y="174" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="50" font-weight="700">DevCollab</text>
+  <text x="100" y="216" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="19">One structured workspace for teams and the work they ship.</text>
+  <text x="100" y="265" fill="#a5f3fc" font-family="Consolas,monospace" font-size="13">ORGANIZATION ISOLATION · RBAC · TASK OWNERSHIP</text>
+</svg>

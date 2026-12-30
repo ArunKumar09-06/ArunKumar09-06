@@ -1,295 +1,268 @@
-# Jinde Arun Kumar
-
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Aspiring+Software+Development+Engineer;Backend+Developer;MERN+Stack+Developer;Competitive+Programmer;National-Level+Hackathon+Winner">
-  <img alt="Jinde Arun Kumar - Software Development Engineer, Backend Developer, and Competitive Programmer" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=1D4ED8&center=true&vCenter=true&width=900&lines=Aspiring+Software+Development+Engineer;Backend+Developer;MERN+Stack+Developer;Competitive+Programmer;National-Level+Hackathon+Winner">
-</picture>
+<img src="assets/hero.svg" width="100%" alt="Jinde Arun Kumar — software engineering, backend development, and problem solving">
 
-<p>
-  <a href="https://github.com/ArunKumar09-06"><img src="https://img.shields.io/badge/GitHub-ArunKumar09--06-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/jinde-arun-kumar-6651a2287"><img src="https://img.shields.io/badge/LinkedIn-Jinde_Arun_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://leetcode.com/u/ArunKumar0908/"><img src="https://img.shields.io/badge/LeetCode-ArunKumar0908-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-  <a href="https://www.codechef.com/users/arun_kumar09"><img src="https://img.shields.io/badge/CodeChef-arun__kumar09-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"></a>
-  <a href="mailto:jindearunkumar6@gmail.com"><img src="https://img.shields.io/badge/Email-jindearunkumar6%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+<br>
 
-<img src="https://komarev.com/ghpvc/?username=ArunKumar09-06&style=for-the-badge&color=38bdf8&label=PROFILE+VIEWS" alt="Profile visitor counter">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=900&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=850&amp;lines=Aspiring+Software+Development+Engineer;Backend+Developer;Competitive+Programmer;Smart+India+Hackathon+Grand+Finalist;National-Level+Hackathon+Winner" alt="Aspiring Software Development Engineer | Backend Developer | Competitive Programmer | SIH Grand Finalist">
+
+<br>
+
+<a href="https://www.linkedin.com/in/jinde-arun-kumar-6651a2287"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/ArunKumar09-06"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+<a href="https://leetcode.com/u/ArunKumar0908/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=111827" alt="LeetCode"></a>
+<a href="https://www.codechef.com/users/arun_kumar09"><img src="https://img.shields.io/badge/CodeChef-684A35?style=for-the-badge&amp;logo=codechef&amp;logoColor=white" alt="CodeChef"></a>
+<a href="mailto:jindearunkumar6@gmail.com"><img src="https://img.shields.io/badge/Email-DB4A39?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=ArunKumar09-06&amp;style=flat&amp;color=4f46e5&amp;label=PROFILE+VIEWS" alt="Profile visitor counter">
 
 </div>
 
-## About Me
+<br>
 
-I am a Computer Science and Engineering undergraduate specializing in AI and ML at G. Pulla Reddy Engineering College, Kurnool. I enjoy turning well-defined software problems into reliable, maintainable applications, with a primary interest in backend engineering and software development.
+## A little about me
 
-I have hands-on experience building and deploying full-stack MERN applications and a strong foundation in Data Structures and Algorithms. I am a LeetCode Knight and a multiple national-level hackathon winner. I led the FRA Atlas team to the Smart India Hackathon 2025 Grand Finale and currently serve as the Competitive Programming Lead at the CodeChef GPREC Chapter.
+I’m a Computer Science and Engineering undergraduate (AI & ML) at **G. Pulla Reddy Engineering College, Kurnool**. I build full-stack products, enjoy solving algorithmic problems, and am especially interested in backend engineering: the APIs, data models, and decisions that make applications dependable.
 
-My approach is to learn core concepts and apply them through practical projects. I am currently expanding my knowledge of backend architecture, database internals, caching, testing, deployment, and system design.
+I learn by building. So far that has meant shipping MERN applications, leading a team to the **Smart India Hackathon 2025 Grand Finale**, earning **LeetCode Knight**, and helping grow competitive programming at my college. I’m now deepening my backend and system-design skills.
 
-<table>
-  <tr>
-    <td><strong>Education</strong></td>
-    <td>B.Tech, Computer Science and Engineering (AI & ML)</td>
-  </tr>
-  <tr>
-    <td><strong>Institution</strong></td>
-    <td>G. Pulla Reddy Engineering College, Kurnool</td>
-  </tr>
-  <tr>
-    <td><strong>Graduation</strong></td>
-    <td>2027</td>
-  </tr>
-  <tr>
-    <td><strong>CGPA</strong></td>
-    <td>8.87 / 10</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/code-window.svg" width="520" alt="Illustration of a code editor; a visual motif, not a screenshot">
+</p>
 
-## Technical Skills
+<p align="center">
+  <strong>B.Tech CSE (AI &amp; ML)</strong> &nbsp;·&nbsp; Class of 2027 &nbsp;·&nbsp; CGPA 8.87 / 10
+</p>
 
-### Programming Languages
+<p align="center">
+  <img src="https://img.shields.io/badge/LeetCode-Knight-4338CA?style=flat-square" alt="LeetCode Knight">
+  <img src="https://img.shields.io/badge/794-Problems_Solved-0891B2?style=flat-square" alt="794 problems solved">
+  <img src="https://img.shields.io/badge/%E2%82%B950,000-Hackathon_Prize-B7791F?style=flat-square" alt="₹50,000 hackathon prize">
+  <img src="https://img.shields.io/badge/SIH_2025-Grand_Finalist-4338CA?style=flat-square" alt="Smart India Hackathon 2025 Grand Finalist">
+  <img src="https://img.shields.io/badge/3-Deployed_Projects-0E7490?style=flat-square" alt="Three featured deployed projects">
+</p>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+## Technology
 
-### Frontend Development
+Tools I use, grouped by where they fit. React is a foundational skill; the roadmap below lists topics I’m still learning.
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+| Area | Stack |
+| --- | --- |
+| **Programming languages** | <img src="https://skillicons.dev/icons?i=java,js&amp;theme=light" alt="Java and JavaScript icons"><br>Java · JavaScript · SQL |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,bootstrap&amp;theme=light" alt="React, HTML, CSS, and Bootstrap icons"><br>React (foundational) · HTML5 · CSS3 · Bootstrap |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express&amp;theme=light" alt="Node.js and Express icons"><br>Node.js · Express.js · REST APIs · JWT · Socket.IO · Mongoose · HTTP-only cookies |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql&amp;theme=light" alt="MongoDB and MySQL icons"><br>MongoDB · MongoDB Atlas · MySQL |
+| **Cloud and deployment** | <img src="https://skillicons.dev/icons?i=vercel,render&amp;theme=light" alt="Vercel and Render icons"><br>Vercel · Render |
+| **Developer tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&amp;theme=light" alt="Git, GitHub, Visual Studio Code, and Postman icons"><br>Git · GitHub · VS Code · Postman |
+| **AI-assisted development** | GitHub Copilot · Claude · Antigravity |
+| **CS foundations** | Data Structures and Algorithms · Object-Oriented Programming · DBMS · Operating Systems · Computer Networks |
 
-### Backend and Data
+## Selected work
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-
-REST APIs, Mongoose, HTTP-only cookies
-
-### Cloud and Developer Tools
-
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![MongoDB Atlas](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-### AI-Assisted Development
-
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-
-### Computer Science Fundamentals
-
-Data Structures and Algorithms | Object-Oriented Programming | Database Management Systems | Operating Systems | Computer Networks
-
-## Featured Projects
+The project covers below are **original illustrations**, not application screenshots.
 
 ### FRA Atlas
 
-**Forest Rights Act Claims Management Platform**
+<img src="assets/projects/fra-atlas.svg" width="100%" alt="Original FRA Atlas banner illustrating the five-stage claim workflow; not an application screenshot">
 
-A MERN application for digitizing Forest Rights Act claims and supporting a structured government approval workflow.
+**Forest Rights Act claims management** · [Repository](https://github.com/ArunKumar09-06/FRA_APP) · [Live demo](https://fra-app.vercel.app/login)
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+Digitizes forest-land claims and makes a complex administrative process trackable—from Gram Sabha through FRC verification and SDLC review to the DLC decision.
 
-- Five-stage claim workflow from Gram Sabha through FRC, SDLC, and DLC review
-- Role-based access and administrator-approved user registration
-- 10 Mongoose models and REST API routes for authentication, claims, and user management
-- Claim creation, filtering, forwarding, verification, and decision recording
-- Led the team that selected FRA Atlas for the Smart India Hackathon 2025 Grand Finale
+- Five-stage claim review; role-based access; claim tracking, verification, and decisions.
+- 10 Mongoose models and REST APIs for claims, authentication, and user administration.
+- **My contribution:** team lead; drove the team’s delivery of the platform through the **Smart India Hackathon 2025 Grand Finale**.
 
-<a href="https://github.com/ArunKumar09-06/FRA_APP"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="FRA Atlas repository"></a>
-<a href="https://fra-app.vercel.app/login"><img src="https://img.shields.io/badge/Live_Demo-38BDF8?style=for-the-badge&logo=vercel&logoColor=black" alt="FRA Atlas live demo"></a>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&amp;theme=light" alt="React, Node.js, Express, and MongoDB">
+
+<br>
+
+<a href="https://fra-app.vercel.app/login"><img src="https://img.shields.io/badge/OPEN_LIVE_DEMO-0891B2?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Open FRA Atlas live demo"></a>
+<a href="https://github.com/ArunKumar09-06/FRA_APP"><img src="https://img.shields.io/badge/SOURCE_CODE-172554?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View FRA Atlas source code"></a>
 
 ---
 
 ### DevCollab
 
-**Multi-Tenant Project and Team Management System**
+<img src="assets/projects/devcollab.svg" width="100%" alt="Original DevCollab banner illustrating organization, team, project, and task relationships; not an application screenshot">
 
-A full-stack collaboration platform that brings organization, team, project, and task management into one workspace.
+**Multi-tenant project and team management** · [Repository](https://github.com/ArunKumar09-06/DevCollab) · [Live demo](https://asset-sense-nine.vercel.app/)
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+Replaces a fragmented toolchain with a shared workspace for organizations to coordinate teams, projects, and delivery.
 
-- Organization-scoped multi-tenancy and role-based authorization
-- 8 Mongoose collections and 7 backend route modules
-- Team and project relationships with organization-level data isolation
-- Task creation, assignment, status, priority, and deadline tracking
-- Cookie-based JWT authentication and protected client routes
+- Organization-scoped data isolation and role-based authorization.
+- 8 Mongoose collections and 7 backend route modules.
+- Create teams and projects; assign and track tasks by ownership, priority, and deadline.
+- **My contribution:** built the full-stack workflows, tenant-aware data model, and cookie-based JWT authentication.
 
-<a href="https://github.com/ArunKumar09-06/DevCollab"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="DevCollab repository"></a>
-<a href="https://asset-sense-nine.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-38BDF8?style=for-the-badge&logo=vercel&logoColor=black" alt="DevCollab live demo"></a>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&amp;theme=light" alt="React, Node.js, Express, and MongoDB">
+
+<br>
+
+<a href="https://asset-sense-nine.vercel.app/"><img src="https://img.shields.io/badge/OPEN_LIVE_DEMO-0891B2?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Open DevCollab live demo"></a>
+<a href="https://github.com/ArunKumar09-06/DevCollab"><img src="https://img.shields.io/badge/SOURCE_CODE-172554?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View DevCollab source code"></a>
 
 ---
 
-### Real-Time Chat Application
+### Real-Time Chat
 
-**One-to-One Messaging Platform**
+<img src="assets/projects/chat.svg" width="100%" alt="Original chat application banner with conversation bubbles; not an application screenshot">
 
-A MERN chat application focused on persistent conversations, real-time delivery, and secure session handling.
+**One-to-one messaging with persistent history** · [Repository](https://github.com/ArunKumar09-06/Chat_Application) · [Live demo](https://chat-application-eight-flame.vercel.app/)
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+A full-stack chat app built around instant delivery and conversations that persist beyond a browser session.
 
-- Real-time one-to-one messaging with room-based Socket.IO communication
-- Persistent conversations and timestamped message history
-- User discovery and profile picture customization
-- HTTP-only cookie JWT authentication and protected REST routes
-- 3 Mongoose models and 8 documented REST API endpoints
+- Socket.IO room-based delivery, authenticated socket connections, and conversation-membership checks.
+- Persistent message history, user discovery, and profile customization.
+- HTTP-only cookie JWT authentication; 3 Mongoose models and 9 documented REST endpoints.
+- **My contribution:** implemented the end-to-end chat experience across the React client, REST API, and Socket.IO backend.
 
-<a href="https://github.com/ArunKumar09-06/Chat_Application"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Chat Application repository"></a>
-<a href="https://chat-application-eight-flame.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-38BDF8?style=for-the-badge&logo=vercel&logoColor=black" alt="Chat Application live demo"></a>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&amp;theme=light" alt="React, Node.js, Express, and MongoDB">
 
-## Achievements and Recognition
+<br>
 
-| Achievement | Date |
+<a href="https://chat-application-eight-flame.vercel.app/"><img src="https://img.shields.io/badge/OPEN_LIVE_DEMO-0891B2?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Open chat application live demo"></a>
+<a href="https://github.com/ArunKumar09-06/Chat_Application"><img src="https://img.shields.io/badge/SOURCE_CODE-172554?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View chat application source code"></a>
+
+## Hall of Fame
+
+**Selected recognition** — documented highlights from the certificates and award evidence below.
+
+<p align="center">
+  <img src="assets/awards/mota-letter-of-appreciation.jpeg" width="32%" alt="Letter of Appreciation from the Ministry of Tribal Affairs, Government of India, dated February 2, 2026">
+  <img src="assets/awards/hackathon-2-ntri-award.jpeg" width="32%" alt="Hackathon 2.0 winning team receiving a 50,000 rupee award at NTRI">
+  <img src="assets/awards/sih-2025-grand-finale.jpeg" width="32%" alt="Smart India Hackathon 2025 Grand Finale participation certificate">
+</p>
+
+| Milestone | Recognition |
 | --- | --- |
-| :india: **Letter of Appreciation - Ministry of Tribal Affairs, Government of India** | January 2026 |
-| :trophy: **Winner - Hackathon 2.0, NTRI, New Delhi - INR 50,000 Cash Prize** | January 2026 |
-| :medal_sports: **Grand Finalist - Smart India Hackathon 2025, Software Edition** | December 2025 |
-| :trophy: **Winner - Tech Savishkaar 4.0 National-Level Hackathon** | February 2026 |
-| :trophy: **Winner - IDEA SPRINT Hackathon, GPREC and IIT Tirupati** | January 2026 |
-| :trophy: **Winner - Outsyslayer Hackathon, organized by Byondcampuz** | March 2026 |
-| :second_place_medal: **2nd Runner-Up - Codex 3.0 Coding Competition** | September 2025 |
-| :third_place_medal: **3rd Place - Code Symposium 2K25 Coding Contest** | March 2025 |
+| **Government of India** | Letter of Appreciation from the Ministry of Tribal Affairs for contributions to the FRA Digital Platform initiative — **February 2026** |
+| **₹50,000 team prize** | Winner, Hackathon 2.0, NTRI, New Delhi — **January 2026** |
+| **National finalist** | Smart India Hackathon 2025, Software Edition — Grand Finale, **December 2025** |
 
-## Competitive Programming
+<details>
+<summary><strong>More awards &amp; certificate evidence</strong></summary>
 
-### LeetCode
+| Date | Achievement | Evidence |
+| --- | --- | --- |
+| February 2026 | **1st place**, Tech Savishkaar 4.0 National-Level Hackathon, HealthTech domain | [View certificate (PDF)](assets/awards/tech-savishkaar-4-certificate.pdf) |
+| January 2026 | **Top position in Round 1**, IDEA SPRINT Hackathon, GPREC with E-Cell, IIT Tirupati | ![IDEA SPRINT certificate](assets/awards/idea-sprint-2026.jpeg) |
+| 2026 | **2nd place**, Outsyslayer Hackathon, Byondcampuz at GPREC | ![Outsyslayer certificate](assets/awards/outsyslayer-2026.jpeg) |
+| September 2025 | **Top position**, CodeX 3.0 coding competition | ![CodeX 3.0 certificate](assets/awards/codex-3-2025.jpeg) |
+| March 2025 | **3rd place**, Code Symposium 2K25 coding contest | ![Code Symposium certificate](assets/awards/code-symposium-2025.jpeg) |
+| December 2025 | **Runner-up**, Google Student Ambassadors college-level event (Webnex) | ![Webnex certificate](assets/awards/webnex-runner-up.jpeg) |
+| January 2026 | Certificate of Appreciation, Hackathon 2.0 National Workshop on FRA Digital Platform Development, NTRI | ![Ministry certificate of appreciation](assets/awards/mota-certificate-of-appreciation.jpeg) |
+| December 2025 | Smart India Hackathon 2025 Software Edition Grand Finale — participation certificate | ![SIH Grand Finale certificate](assets/awards/sih-2025-grand-finale.jpeg) |
+| February 2026 | Ministry of Tribal Affairs Letter of Appreciation | ![Ministry letter of appreciation](assets/awards/mota-letter-of-appreciation.jpeg) |
+| January 2026 | Hackathon 2.0, NTRI — winning team and ₹50,000 award | ![Hackathon 2.0 award photo](assets/awards/hackathon-2-ntri-award.jpeg) |
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/ArunKumar0908?theme=dark&font=JetBrains%20Mono&ext=contest&border=0&radius=12)](https://leetcode.com/u/ArunKumar0908/)
+</details>
 
-- **Knight**
-- Maximum rating: **1876**
-- Problems solved: **794**
-- [View LeetCode profile](https://leetcode.com/u/ArunKumar0908/)
+## Competitive programming
 
-### CodeChef
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <strong>LeetCode</strong><br>
+      <a href="https://leetcode.com/u/ArunKumar0908/"><img src="https://leetcard.jacoblin.cool/ArunKumar0908?theme=dark&amp;font=JetBrains%20Mono&amp;ext=contest&amp;border=0&amp;radius=12" alt="Dynamic LeetCode contest and problem-solving statistics for ArunKumar0908"></a>
+    </td>
+    <td valign="top">
+      <strong>CodeChef</strong><br><br>
+      <img src="https://img.shields.io/badge/2--Star_Coder-684A35?style=for-the-badge&amp;logo=codechef&amp;logoColor=white" alt="CodeChef 2-star coder"><br><br>
+      Maximum rating: <strong>1502</strong><br>
+      <a href="https://www.codechef.com/users/arun_kumar09">arun_kumar09 ↗</a>
+    </td>
+  </tr>
+</table>
 
-- **2-Star Coder**
-- Maximum rating: **1502**
-- [View CodeChef profile](https://www.codechef.com/users/arun_kumar09)
+**LeetCode — text fallback:** Knight · maximum rating **1876** · **794 problems solved** · [Profile](https://leetcode.com/u/ArunKumar0908/). The card above is a third-party dynamic service; these text values remain if it is unavailable.
 
-### HackerRank
+**HackerRank:** Java (Basic) Certified · **5-Star in Problem Solving** · [Profile](https://www.hackerrank.com/profile/Arun_kumar0904).
 
-- Java (Basic) Certified
-- 5-Star in Problem Solving
-- [View HackerRank profile](https://www.hackerrank.com/profile/Arun_kumar0904)
+## Leadership &amp; certifications
 
-## Leadership Experience
+### Competitive Programming Lead · CodeChef GPREC Chapter
 
-### Competitive Programming Lead - CodeChef GPREC Chapter
+**July 2025 – Present**
 
-**July 2025 - Present**
+| 3 | 5 | 10+ |
+| ---: | ---: | ---: |
+| DSA / CP hands-on sessions | Coding contests organized | Students mentored |
 
-- Conducted 3 hands-on sessions on Data Structures and Competitive Programming.
-- Organized 5 coding contests.
-- Mentored 10+ junior students in problem-solving and interview preparation.
-- Contributed to building a stronger competitive programming culture on campus.
-- Led the FRA Atlas team to the Smart India Hackathon 2025 Grand Finale.
-
-## Certifications
+I help grow the campus competitive programming community through practice, contests, and interview-preparation mentoring. I also led the FRA Atlas team to the Smart India Hackathon 2025 Grand Finale.
 
 | Certification | Issuer |
 | --- | --- |
-| Certified Smart Coder - Data Structures and Algorithms | Smart Interviews |
-| NPTEL Entrepreneurship - Elite | IIT Madras |
+| **Certified Smart Coder** — Data Structures and Algorithms | Smart Interviews |
+| **Entrepreneurship — Elite** | NPTEL, IIT Madras |
 
-## Currently Learning
+## The journey &amp; what’s next
 
-These are the backend engineering topics in my current learning roadmap, not claimed mastery areas:
-
-| Area | Focus |
+| Chapter | Milestone |
 | --- | --- |
-| MongoDB | Advanced queries and query optimization |
-| Data | Indexing and transactions |
-| Caching | Redis |
-| APIs | Rate limiting |
-| Quality | Automated testing |
-| Deployment | Docker and containerization |
-| Delivery | CI/CD pipelines |
-| Architecture | System design and scalable backend architecture |
+| **2025 · Build &amp; compete** | Placed in campus coding contests; took on the Competitive Programming Lead role; FRA Atlas reached the SIH 2025 Grand Finale. |
+| **2026 · Build for impact** | Led the FRA team through Hackathon 2.0 at NTRI; received Ministry of Tribal Affairs appreciation; earned hackathon and coding-contest recognition. |
+| **Next · Backend depth** | Keep building while learning how to make data-intensive services faster, safer, easier to test, and ready to scale. |
 
-## GitHub Statistics
+My current backend learning roadmap—not a list of technologies I claim to have mastered:
 
-<div align="center">
+`Advanced MongoDB & query optimization` · `Indexing & transactions` · `Redis & caching` · `API rate limiting` · `Automated testing` · `Docker` · `CI/CD` · `System design` · `Scalable backend architecture`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ArunKumar09-06&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=tokyonight&title_color=38BDF8&icon_color=A78BFA&text_color=C9D1D9&bg_color=0D1117">
-  <img alt="GitHub statistics for ArunKumar09-06" src="https://github-readme-stats.vercel.app/api?username=ArunKumar09-06&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=default&title_color=1D4ED8&icon_color=7C3AED">
-</picture>
+## GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ArunKumar09-06&layout=compact&hide_border=true&theme=tokyonight&title_color=38BDF8&text_color=C9D1D9&bg_color=0D1117">
-  <img alt="Most-used programming languages for ArunKumar09-06" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArunKumar09-06&layout=compact&hide_border=true&theme=default&title_color=1D4ED8">
-</picture>
-
-</div>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=ArunKumar09-06&hide_border=true&theme=tokyonight&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8&background=0D1117">
-  <img alt="GitHub contribution streak for ArunKumar09-06" src="https://github-readme-streak-stats.herokuapp.com/?user=ArunKumar09-06&hide_border=true&theme=default">
-</picture>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ArunKumar09-06&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph for ArunKumar09-06">
-
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArunKumar09-06/ArunKumar09-06/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/ArunKumar09-06/ArunKumar09-06/output/github-contribution-grid-snake.svg">
-</picture>
-
-## Connect With Me
-
-<p>
-  <a href="https://www.linkedin.com/in/jinde-arun-kumar-6651a2287"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/ArunKumar09-06"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://leetcode.com/u/ArunKumar0908/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-  <a href="https://www.codechef.com/users/arun_kumar09"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"></a>
-  <a href="https://www.hackerrank.com/profile/Arun_kumar0904"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank"></a>
-  <a href="mailto:jindearunkumar6@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ArunKumar09-06&amp;theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ArunKumar09-06&amp;theme=github" alt="GitHub overview statistics for ArunKumar09-06">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ArunKumar09-06&amp;theme=github_dark">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ArunKumar09-06&amp;theme=github" alt="Repository language distribution for ArunKumar09-06">
+  </picture>
 </p>
 
-Open to Software Development Engineering internships, backend development opportunities, technical collaborations, and learning opportunities.
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ArunKumar09-06&amp;hide_border=true&amp;ring=38bdf8&amp;fire=a78bfa&amp;currStreakLabel=67e8f9&amp;background=0b1222&amp;border=273449&amp;sideLabels=cbd5e1&amp;currStreakNum=f8fafc&amp;sideNums=f8fafc&amp;dates=94a3b8" alt="GitHub contribution streak for ArunKumar09-06">
+</p>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0F172A,50:1D4ED8,100:7C3AED" alt="Footer banner">
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArunKumar09-06&amp;bg_color=0b1222&amp;color=cbd5e1&amp;line=38bdf8&amp;point=a78bfa&amp;area=true&amp;hide_border=true" width="100%" alt="Contribution activity graph for ArunKumar09-06">
+</p>
 
-## Profile Repository Setup
+If a third-party analytics card is unavailable, see the source of truth on my [GitHub profile](https://github.com/ArunKumar09-06) and its contribution calendar.
 
-1. Create a public repository named exactly `ArunKumar09-06`.
-2. Add this file as `README.md` in the repository root.
-3. Commit [snake.yml](.github/workflows/snake.yml) at `.github/workflows/snake.yml`.
-4. In the repository settings, open **Actions > General** and allow read and write workflow permissions.
-5. Run **Generate Snake Animation** once from the Actions tab.
-6. Verify that the `output` branch and generated SVG files appear.
-7. Push future README changes to the default branch.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArunKumar09-06/ArunKumar09-06/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/ArunKumar09-06/ArunKumar09-06/output/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution snake for ArunKumar09-06">
+  </picture>
+</p>
 
+## In progress
+
+The snake is generated by [`.github/workflows/snake.yml`](.github/workflows/snake.yml). To publish it from the profile repository:
+
+1. Create a **public** repository named exactly `ArunKumar09-06`.
+2. Add this README, the `assets/` directory, and the workflow at `.github/workflows/snake.yml` on the default branch.
+3. In **Settings → Actions → General → Workflow permissions**, allow read and write access to repository contents.
+4. Run **Generate Snake Animation** from the Actions tab, or push to `main`.
+5. Confirm the `output` branch contains both SVG files. The workflow refreshes them daily.
+
+## Let’s connect
+
+I’m open to **Software Development Engineering internships**, **backend development opportunities**, technical collaborations, and learning opportunities.
+
+<p align="center">
+  <a href="mailto:jindearunkumar6@gmail.com"><img src="https://img.shields.io/badge/Email-jindearunkumar6%40gmail.com-DB4A39?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Jinde Arun Kumar"></a>
+  <a href="https://www.linkedin.com/in/jinde-arun-kumar-6651a2287"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"></a>
+  <a href="https://github.com/ArunKumar09-06"><img src="https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Follow on GitHub"></a>
+  <a href="https://leetcode.com/u/ArunKumar0908/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=111827" alt="LeetCode profile"></a>
+  <a href="https://www.codechef.com/users/arun_kumar09"><img src="https://img.shields.io/badge/CodeChef-Profile-684A35?style=for-the-badge&amp;logo=codechef&amp;logoColor=white" alt="CodeChef profile"></a>
+  <a href="https://www.hackerrank.com/profile/Arun_kumar0904"><img src="https://img.shields.io/badge/HackerRank-Profile-00A95C?style=for-the-badge&amp;logo=hackerrank&amp;logoColor=white" alt="HackerRank profile"></a>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Original navy, blue, and violet wave footer">
+</p>

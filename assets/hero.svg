@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Jinde Arun Kumar — software developer portfolio</title>
+  <desc id="desc">Midnight navy portfolio banner with cyan and violet light trails and a subtle geometric grid.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080f22"/>
+      <stop offset=".55" stop-color="#101b3d"/>
+      <stop offset="1" stop-color="#171235"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset=".52" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="mist" cx="1" cy="0" r="1">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#a5b4fc" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#mist)"/>
+  <path d="M0 303C174 246 303 335 463 291S760 196 914 253s192 72 286 30" fill="none" stroke="url(#glow)" stroke-opacity=".42" stroke-width="2"/>
+  <path d="M0 320C193 268 317 352 489 309s290-87 436-33 190 68 275 37" fill="none" stroke="url(#glow)" stroke-opacity=".2" stroke-width="1"/>
+  <circle cx="1044" cy="100" r="94" fill="none" stroke="#67e8f9" stroke-opacity=".12"/>
+  <circle cx="1044" cy="100" r="66" fill="none" stroke="#a78bfa" stroke-opacity=".18"/>
+  <circle cx="1044" cy="100" r="5" fill="#67e8f9"/>
+  <path d="M990 100h108M1044 46v108" stroke="#67e8f9" stroke-opacity=".12"/>
+  <rect x="80" y="70" width="4" height="214" rx="2" fill="url(#glow)"/>
+  <text x="112" y="130" fill="#a5f3fc" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="4">SOFTWARE ENGINEERING · BACKEND · PROBLEM SOLVING</text>
+  <text x="108" y="202" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="700" letter-spacing="-1.5">Jinde Arun Kumar</text>
+  <text x="112" y="246" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="20">Building practical products. Growing into reliable backend engineering.</text>
+  <g transform="translate(112 275)" font-family="Consolas,monospace" font-size="13">
+    <rect width="153" height="32" rx="16" fill="#38bdf8" fill-opacity=".12" stroke="#38bdf8" stroke-opacity=".38"/>
+    <text x="17" y="21" fill="#bae6fd">B.Tech · AI &amp; ML</text>
+    <rect x="166" width="150" height="32" rx="16" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".38"/>
+    <text x="183" y="21" fill="#ddd6fe">Class of 2027</text>
+  </g>
+</svg>
