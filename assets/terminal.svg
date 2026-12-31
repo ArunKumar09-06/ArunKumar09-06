@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="310" viewBox="0 0 760 310" role="img" aria-labelledby="title desc">
+  <title id="title">About me, in the terminal</title>
+  <desc id="desc">Animated terminal lines introduce a CSE AI and ML undergraduate who builds full-stack products and is growing in backend engineering.</desc>
+  <style>
+    .line {
+      animation: reveal .55s ease-out both;
+    }
+    .line-two { animation-delay: .45s; }
+    .line-three { animation-delay: .9s; }
+    .line-four { animation-delay: 1.35s; }
+    .cursor {
+      animation: blink 1.1s steps(2, start) infinite;
+    }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(7px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes blink {
+      to { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .line, .cursor { animation: none; opacity: 1; transform: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1429"/>
+      <stop offset="1" stop-color="#171638"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="744" height="294" rx="20" fill="url(#panel)" stroke="#334155"/>
+  <path d="M8 62h744" stroke="#334155"/>
+  <circle cx="36" cy="35" r="6" fill="#fb7185"/>
+  <circle cx="58" cy="35" r="6" fill="#fbbf24"/>
+  <circle cx="80" cy="35" r="6" fill="#34d399"/>
+  <text x="112" y="41" fill="#94a3b8" font-family="Consolas,monospace" font-size="15">arun@profile: ~</text>
+  <g font-family="Consolas,monospace" font-size="19">
+    <text x="42" y="112" fill="#67e8f9">&gt;</text>
+    <text x="67" y="112" fill="#e2e8f0">whoami</text>
+    <text class="line" x="220" y="112" fill="#c4b5fd">CSE (AI &amp; ML) undergraduate · Class of 2027</text>
+
+    <text x="42" y="158" fill="#67e8f9">&gt;</text>
+    <text x="67" y="158" fill="#e2e8f0">build</text>
+    <text class="line line-two" x="220" y="158" fill="#c4b5fd">Full-stack products for real-world workflows</text>
+
+    <text x="42" y="204" fill="#67e8f9">&gt;</text>
+    <text x="67" y="204" fill="#e2e8f0">focus --now</text>
+    <text class="line line-three" x="220" y="204" fill="#c4b5fd">Backend engineering · system design</text>
+
+    <text x="42" y="250" fill="#67e8f9">&gt;</text>
+    <text x="67" y="250" fill="#e2e8f0">milestone</text>
+    <text class="line line-four" x="220" y="250" fill="#c4b5fd">Smart India Hackathon 2025 · Grand Finale</text>
+    <rect class="cursor" x="716" y="233" width="10" height="22" rx="2" fill="#67e8f9"/>
+  </g>
+  <rect x="42" y="277" width="676" height="2" rx="1" fill="url(#rule)" opacity=".58"/>
+</svg>

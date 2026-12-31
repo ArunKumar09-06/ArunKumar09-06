@@ -1,6 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
-  <title id="title">Blue-violet portfolio footer</title>
-  <desc id="desc">A quiet midnight wave with cyan and violet light at the horizon.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-labelledby="title desc">
+  <title id="title">Animated blue-violet portfolio footer</title>
+  <desc id="desc">A calm midnight-blue footer with gently moving sky-blue and violet wave highlights.</desc>
+  <style>
+    .wave-back {
+      animation: drift 16s ease-in-out infinite alternate;
+    }
+    .wave-front {
+      animation: drift 11s ease-in-out infinite alternate-reverse;
+    }
+    .spark {
+      animation: glow 3.8s ease-in-out infinite;
+    }
+    @keyframes drift {
+      to { transform: translateX(22px); }
+    }
+    @keyframes glow {
+      50% { opacity: .85; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .wave-back, .wave-front, .spark { animation: none; }
+    }
+  </style>
   <defs>
     <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#0b1222"/>
@@ -13,8 +33,9 @@
       <stop offset="1" stop-color="#a78bfa"/>
     </linearGradient>
   </defs>
-  <path d="M0 40C190 110 348 108 523 57s351-72 506-16 129 54 171 42v67H0Z" fill="url(#night)"/>
-  <path d="M0 40C190 110 348 108 523 57s351-72 506-16 129 54 171 42" fill="none" stroke="url(#edge)" stroke-opacity=".7" stroke-width="2"/>
-  <circle cx="1020" cy="85" r="44" fill="#67e8f9" opacity=".05"/>
-  <circle cx="1020" cy="85" r="28" fill="none" stroke="#a78bfa" stroke-opacity=".2"/>
+  <path class="wave-back" d="M0 39C156 93 294 92 426 58s270-56 390-13 111 40 144 29v76H0Z" fill="url(#night)"/>
+  <path class="wave-front" d="M0 48C176 108 310 99 450 61s280-54 387-13 93 37 123 29" fill="none" stroke="url(#edge)" stroke-opacity=".75" stroke-width="2"/>
+  <circle cx="824" cy="82" r="42" fill="#67e8f9" opacity=".06"/>
+  <circle cx="824" cy="82" r="27" fill="none" stroke="#a78bfa" stroke-opacity=".24"/>
+  <circle class="spark" cx="851" cy="57" r="4" fill="#67e8f9"/>
 </svg>
