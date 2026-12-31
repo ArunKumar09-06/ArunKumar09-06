@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="40" viewBox="0 0 176 40" role="img" aria-labelledby="title desc">
+  <title id="title">Contribution snake workflow</title>
+  <desc id="desc">A navy and sky-blue button linking to the GitHub Actions workflow that generates the contribution snake.</desc>
+  <rect x="1" y="1" width="174" height="38" rx="12" fill="#0b1429" stroke="#38bdf8" stroke-opacity=".8" stroke-width="2"/>
+  <circle cx="21" cy="20" r="13" fill="#164e63"/>
+  <path d="M14 24c3-7 5-7 8 0s5 7 8 0M14 17h4" fill="none" stroke="#a5f3fc" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="43" y="18" fill="#cffafe" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing=".4">SNAKE WORKFLOW</text>
+  <text x="43" y="30" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="9">View generator</text>
+  <path d="M154 15v10m-4-6 4-4 4 4" fill="none" stroke="#67e8f9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

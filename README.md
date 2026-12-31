@@ -4,8 +4,16 @@
 
 **Aspiring Software Development Engineer** · Backend development · Competitive programming
 
-[LinkedIn](https://www.linkedin.com/in/jinde-arun-kumar-6651a2287) · [GitHub](https://github.com/ArunKumar09-06) · [LeetCode](https://leetcode.com/u/ArunKumar0908/) · [Email](mailto:jindearunkumar6@gmail.com)
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/jinde-arun-kumar-6651a2287"><img src="assets/buttons/linkedin.svg" alt="Connect with Jinde on LinkedIn"></a>
+  &nbsp;
+  <a href="https://github.com/ArunKumar09-06"><img src="assets/buttons/github.svg" alt="Visit Jinde’s GitHub profile"></a>
+</p>
+<p align="center">
+  <a href="https://leetcode.com/u/ArunKumar0908/"><img src="assets/buttons/leetcode.svg" alt="Visit Jinde’s LeetCode profile"></a>
+  &nbsp;
+  <a href="mailto:jindearunkumar6@gmail.com"><img src="assets/buttons/email.svg" alt="Email Jinde Arun Kumar"></a>
+</p>
 </div>
 
 ---
@@ -169,15 +177,17 @@ I learn by building. I led a team whose Forest Rights Act platform reached the *
 
 ## 05 / Coding profiles
 
-- **LeetCode:** Knight · maximum rating **1876** · **794 problems solved** · [Profile](https://leetcode.com/u/ArunKumar0908/)
-- **CodeChef:** **2-star coder** · maximum rating **1502** · [Profile](https://www.codechef.com/users/arun_kumar09)
-- **HackerRank:** Java (Basic) Certified · **5-Star in Problem Solving** · [Profile](https://www.hackerrank.com/profile/Arun_kumar0904)
+- **LeetCode:** Knight · maximum rating **1876** · **794 problems solved** · <a href="https://leetcode.com/u/ArunKumar0908/"><img src="assets/buttons/leetcode.svg" alt="Open LeetCode profile"></a>
+- **CodeChef:** **2-star coder** · maximum rating **1502** · <a href="https://www.codechef.com/users/arun_kumar09"><img src="assets/buttons/codechef.svg" alt="Open CodeChef profile"></a>
+- **HackerRank:** Java (Basic) Certified · **5-Star in Problem Solving** · <a href="https://www.hackerrank.com/profile/Arun_kumar0904"><img src="assets/buttons/hackerrank.svg" alt="Open HackerRank profile"></a>
 
 ---
 
 ## 06 / GitHub activity
 
-See my [GitHub profile and contribution calendar](https://github.com/ArunKumar09-06).
+<p align="center">
+  <a href="https://github.com/ArunKumar09-06"><img src="assets/buttons/github.svg" alt="View GitHub profile and contribution calendar"></a>
+</p>
 
 <p align="center">
   <picture>
@@ -186,7 +196,9 @@ See my [GitHub profile and contribution calendar](https://github.com/ArunKumar09
   </picture>
 </p>
 
-The contribution snake is published by [`.github/workflows/snake.yml`](.github/workflows/snake.yml).
+<p align="center">
+  <a href=".github/workflows/snake.yml"><img src="assets/buttons/snake-workflow.svg" alt="View the contribution snake workflow"></a>
+</p>
 
 ---
 
@@ -196,7 +208,21 @@ I’m open to **Software Development Engineering internships**, **backend develo
 
 <div align="center">
 
-[Email](mailto:jindearunkumar6@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jinde-arun-kumar-6651a2287) · [GitHub](https://github.com/ArunKumar09-06) · [LeetCode](https://leetcode.com/u/ArunKumar0908/) · [CodeChef](https://www.codechef.com/users/arun_kumar09) · [HackerRank](https://www.hackerrank.com/profile/Arun_kumar0904)
+<p align="center">
+  <a href="mailto:jindearunkumar6@gmail.com"><img src="assets/buttons/email.svg" alt="Email Jinde Arun Kumar"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/jinde-arun-kumar-6651a2287"><img src="assets/buttons/linkedin.svg" alt="Connect with Jinde on LinkedIn"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ArunKumar09-06"><img src="assets/buttons/github.svg" alt="Visit Jinde’s GitHub profile"></a>
+  &nbsp;
+  <a href="https://leetcode.com/u/ArunKumar0908/"><img src="assets/buttons/leetcode.svg" alt="Visit Jinde’s LeetCode profile"></a>
+</p>
+<p align="center">
+  <a href="https://www.codechef.com/users/arun_kumar09"><img src="assets/buttons/codechef.svg" alt="Visit Jinde’s CodeChef profile"></a>
+  &nbsp;
+  <a href="https://www.hackerrank.com/profile/Arun_kumar0904"><img src="assets/buttons/hackerrank.svg" alt="Visit Jinde’s HackerRank profile"></a>
+</p>
 
 <img src="assets/footer.svg" width="100%" alt="Animated midnight-blue footer with subtle sky-blue and violet waves">
 

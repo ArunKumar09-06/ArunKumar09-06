@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="40" viewBox="0 0 148 40" role="img" aria-labelledby="title desc">
+  <title id="title">HackerRank profile</title>
+  <desc id="desc">A navy and green HackerRank profile button with an H mark.</desc>
+  <rect x="1" y="1" width="146" height="38" rx="12" fill="#0b1429" stroke="#4ade80" stroke-opacity=".82" stroke-width="2"/>
+  <circle cx="21" cy="20" r="13" fill="#14532d"/>
+  <path d="M16 14v12m10-12v12M16 20h10" fill="none" stroke="#bbf7d0" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="43" y="18" fill="#dcfce7" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing=".4">HACKERRANK</text>
+  <text x="43" y="30" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="9">Profile</text>
+  <path d="M126 15v10m-4-6 4-4 4 4" fill="none" stroke="#86efac" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

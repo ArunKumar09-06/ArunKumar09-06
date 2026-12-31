@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="40" viewBox="0 0 148 40" role="img" aria-labelledby="title desc">
+  <title id="title">CodeChef profile</title>
+  <desc id="desc">A navy and coral CodeChef profile button with a chef-hat mark.</desc>
+  <rect x="1" y="1" width="146" height="38" rx="12" fill="#0b1429" stroke="#fb7185" stroke-opacity=".82" stroke-width="2"/>
+  <circle cx="21" cy="20" r="13" fill="#881337"/>
+  <path d="M13 22h16v5H13zM15 21a3 3 0 0 1 5-2 3 3 0 0 1 6 0 2.5 2.5 0 0 1 1 4H15z" fill="none" stroke="#fecdd3" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="43" y="18" fill="#ffe4e6" font-family="Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing=".6">CODECHEF</text>
+  <text x="43" y="30" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="9">Profile</text>
+  <path d="M126 15v10m-4-6 4-4 4 4" fill="none" stroke="#fda4af" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
