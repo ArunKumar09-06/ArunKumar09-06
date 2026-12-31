@@ -32,7 +32,13 @@ I learn by building. I led a team whose Forest Rights Act platform reached the *
 
 <img src="assets/projects/fra-atlas.svg" width="100%" alt="Original FRA Atlas illustration showing the five-stage forest rights claim workflow; not an application screenshot">
 
-**Forest Rights Act claims management** · [Repository](https://github.com/ArunKumar09-06/FRA_APP) · [Live demo](https://fra-app.vercel.app/login)
+**Forest Rights Act claims management**
+
+<p align="center">
+  <a href="https://github.com/ArunKumar09-06/FRA_APP"><img src="assets/repository-button.svg" alt="Open the FRA Atlas source repository"></a>
+  &nbsp;&nbsp;
+  <a href="https://fra-app.vercel.app/login"><img src="assets/live-demo-button.svg" alt="Open the FRA Atlas live demo"></a>
+</p>
 
 - **Problem:** Make a complex forest-land claims process trackable from Gram Sabha through FRC verification and SDLC review to the DLC decision.
 - **Key features:** Five-stage claim review, role-based access, claim tracking, verification, and decisions; 10 Mongoose models and REST APIs for claims, authentication, and user administration.
@@ -43,7 +49,13 @@ I learn by building. I led a team whose Forest Rights Act platform reached the *
 
 <img src="assets/projects/devcollab.svg" width="100%" alt="Original DevCollab illustration showing organization, team, project, and task relationships; not an application screenshot">
 
-**Multi-tenant project and team management** · [Repository](https://github.com/ArunKumar09-06/DevCollab) · [Live demo](https://asset-sense-nine.vercel.app/)
+**Multi-tenant project and team management**
+
+<p align="center">
+  <a href="https://github.com/ArunKumar09-06/DevCollab"><img src="assets/repository-button.svg" alt="Open the DevCollab source repository"></a>
+  &nbsp;&nbsp;
+  <a href="https://asset-sense-nine.vercel.app/"><img src="assets/live-demo-button.svg" alt="Open the DevCollab live demo"></a>
+</p>
 
 - **Problem:** Bring organization, team, project, and delivery coordination into one shared workspace.
 - **Key features:** Organization-scoped data isolation, role-based authorization, and task ownership, priority, and deadline tracking; 8 Mongoose collections and 7 backend route modules.
@@ -54,7 +66,13 @@ I learn by building. I led a team whose Forest Rights Act platform reached the *
 
 <img src="assets/projects/chat.svg" width="100%" alt="Original real-time chat illustration with conversation bubbles; not an application screenshot">
 
-**One-to-one messaging with persistent history** · [Repository](https://github.com/ArunKumar09-06/Chat_Application) · [Live demo](https://chat-application-eight-flame.vercel.app/)
+**One-to-one messaging with persistent history**
+
+<p align="center">
+  <a href="https://github.com/ArunKumar09-06/Chat_Application"><img src="assets/repository-button.svg" alt="Open the Real-Time Chat source repository"></a>
+  &nbsp;&nbsp;
+  <a href="https://chat-application-eight-flame.vercel.app/"><img src="assets/live-demo-button.svg" alt="Open the Real-Time Chat live demo"></a>
+</p>
 
 - **Problem:** Make one-to-one conversations available instantly and keep their history beyond a browser session.
 - **Key features:** Socket.IO room-based delivery, authenticated sockets, conversation-membership checks, persistent messages, user discovery, and profile customization; 3 Mongoose models and 9 documented REST endpoints.
@@ -77,7 +95,7 @@ I learn by building. I led a team whose Forest Rights Act platform reached the *
 
 | Date | Achievement or certificate | Evidence |
 | --- | --- | --- |
-| February 2026 | 1st place, Tech Savishkaar 4.0 National-Level Hackathon, HealthTech | [Certificate (PDF)](assets/awards/tech-savishkaar-4-certificate.pdf) |
+| February 2026 | 1st place, Tech Savishkaar 4.0 National-Level Hackathon, HealthTech | Certificate image below |
 | February 2026 | Ministry of Tribal Affairs Letter of Appreciation | ![Letter of Appreciation from the Ministry of Tribal Affairs](assets/awards/mota-letter-of-appreciation.jpeg) |
 | January 2026 | Hackathon 2.0, NTRI — winning team and ₹50,000 award | ![Hackathon 2.0 team award at NTRI](assets/awards/hackathon-2-ntri-award.jpeg) |
 | January 2026 | Certificate of Appreciation, National Workshop on FRA Digital Platform Development, NTRI | ![Certificate of Appreciation](assets/awards/mota-certificate-of-appreciation.jpeg) |
@@ -87,6 +105,10 @@ I learn by building. I led a team whose Forest Rights Act platform reached the *
 | December 2025 | Runner-up, Google Student Ambassadors college-level event (Webnex) | ![Webnex runner-up certificate](assets/awards/webnex-runner-up.jpeg) |
 | September 2025 | Top position, CodeX 3.0 | ![CodeX 3.0 certificate](assets/awards/codex-3-2025.jpeg) |
 | March 2025 | 3rd place, Code Symposium 2K25 | ![Code Symposium certificate](assets/awards/code-symposium-2025.jpeg) |
+
+<p align="center">
+  <img src="assets/awards/tech-savishkaar-4-certificate.png" width="75%" alt="Tech Savishkaar 4.0 Certificate of Appreciation for first place in the HealthTech domain, dated February 21, 2026">
+</p>
 
 **Other certifications**
 
@@ -101,16 +123,45 @@ I learn by building. I led a team whose Forest Rights Act platform reached the *
 ## 04 / Technology
 
 <p align="center">
-  <img src="assets/tech-stack.svg" width="100%" alt="Technology groups: Java, JavaScript, SQL; React, HTML5, CSS3, Bootstrap; Node.js, Express.js, REST APIs, JWT, Socket.IO, Mongoose, HTTP-only cookies; MongoDB, MongoDB Atlas, MySQL; Vercel, Render; Git, GitHub, VS Code, Postman">
+  <strong>Programming languages</strong><br>
+  <img src="assets/stack/languages.svg" alt="Java and JavaScript logos"><br>
+  Java · JavaScript · SQL
 </p>
 
-- **Languages:** Java · JavaScript · SQL
-- **Frontend:** React (foundational) · HTML5 · CSS3 · Bootstrap
-- **Backend:** Node.js · Express.js · REST APIs · JWT · Socket.IO · Mongoose · HTTP-only cookies
-- **Databases:** MongoDB · MongoDB Atlas · MySQL
-- **Cloud &amp; tools:** Vercel · Render · Git · GitHub · VS Code · Postman
-- **AI-assisted development:** GitHub Copilot · Claude · Antigravity
-- **CS foundations:** Data Structures and Algorithms · Object-Oriented Programming · DBMS · Operating Systems · Computer Networks
+<p align="center">
+  <strong>Frontend</strong><br>
+  <img src="assets/stack/frontend.svg" alt="React, HTML, CSS, and Bootstrap logos"><br>
+  React (foundational) · HTML5 · CSS3 · Bootstrap
+</p>
+
+<p align="center">
+  <strong>Backend &amp; APIs</strong><br>
+  <img src="assets/stack/backend.svg" alt="Node.js and Express logos"><br>
+  Node.js · Express.js · REST APIs · JWT · Socket.IO · Mongoose · HTTP-only cookies
+</p>
+
+<p align="center">
+  <strong>Databases</strong><br>
+  <img src="assets/stack/databases.svg" alt="MongoDB and MySQL logos"><br>
+  MongoDB · MongoDB Atlas · MySQL
+</p>
+
+<p align="center">
+  <strong>Cloud &amp; deployment</strong><br>
+  <img src="assets/stack/deployment.svg" alt="Vercel logo">
+  <img src="assets/stack/render.svg" width="48" height="48" alt="Render logo"><br>
+  Vercel · Render
+</p>
+
+<p align="center">
+  <strong>Developer tools</strong><br>
+  <img src="assets/stack/tools.svg" alt="Git, GitHub, Visual Studio Code, and Postman logos"><br>
+  Git · GitHub · VS Code · Postman
+</p>
+
+**Also used:** GitHub Copilot · Claude · Antigravity
+
+**CS foundations:** Data Structures and Algorithms · Object-Oriented Programming · DBMS · Operating Systems · Computer Networks
 
 **Currently learning:** Advanced MongoDB and query optimization · Indexing and transactions · Redis and caching · API rate limiting · Automated testing · Docker · CI/CD · System design · Scalable backend architecture
 
