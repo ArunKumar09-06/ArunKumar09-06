@@ -14,5 +14,5 @@
   <path d="M26 21h3v4" fill="none" stroke="#c4b5fd" stroke-width="1.6"/>
   <text x="49" y="20" fill="#c4b5fd" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">DEVCOLLAB</text>
   <text x="49" y="34" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing=".5">SOURCE REPO</text>
-  <path d="M166 17h11v14h-11zM169 21h5M169 25h5M169 28h3" fill="none" stroke="#ddd6fe" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m168 19-4 5 4 5m8-10 4 5-4 5m-2-12-2 14" fill="none" stroke="#ddd6fe" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
