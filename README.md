@@ -35,9 +35,9 @@ I learn by building. I led a team whose Forest Rights Act platform reached the *
 **Forest Rights Act claims management**
 
 <p align="center">
-  <a href="https://github.com/ArunKumar09-06/FRA_APP"><img src="assets/repository-button.svg" alt="Open the FRA Atlas source repository"></a>
+  <a href="https://github.com/ArunKumar09-06/FRA_APP"><img src="assets/buttons/fra-atlas-source.svg" alt="Open the FRA Atlas source repository"></a>
   &nbsp;&nbsp;
-  <a href="https://fra-app.vercel.app/login"><img src="assets/live-demo-button.svg" alt="Open the FRA Atlas live demo"></a>
+  <a href="https://fra-app.vercel.app/login"><img src="assets/buttons/fra-atlas-live.svg" alt="Open the FRA Atlas live demo"></a>
 </p>
 
 - **Problem:** Make a complex forest-land claims process trackable from Gram Sabha through FRC verification and SDLC review to the DLC decision.
@@ -52,9 +52,9 @@ I learn by building. I led a team whose Forest Rights Act platform reached the *
 **Multi-tenant project and team management**
 
 <p align="center">
-  <a href="https://github.com/ArunKumar09-06/DevCollab"><img src="assets/repository-button.svg" alt="Open the DevCollab source repository"></a>
+  <a href="https://github.com/ArunKumar09-06/DevCollab"><img src="assets/buttons/devcollab-source.svg" alt="Open the DevCollab source repository"></a>
   &nbsp;&nbsp;
-  <a href="https://asset-sense-nine.vercel.app/"><img src="assets/live-demo-button.svg" alt="Open the DevCollab live demo"></a>
+  <a href="https://asset-sense-nine.vercel.app/"><img src="assets/buttons/devcollab-live.svg" alt="Open the DevCollab live demo"></a>
 </p>
 
 - **Problem:** Bring organization, team, project, and delivery coordination into one shared workspace.
@@ -69,9 +69,9 @@ I learn by building. I led a team whose Forest Rights Act platform reached the *
 **One-to-one messaging with persistent history**
 
 <p align="center">
-  <a href="https://github.com/ArunKumar09-06/Chat_Application"><img src="assets/repository-button.svg" alt="Open the Real-Time Chat source repository"></a>
+  <a href="https://github.com/ArunKumar09-06/Chat_Application"><img src="assets/buttons/chat-source.svg" alt="Open the Real-Time Chat source repository"></a>
   &nbsp;&nbsp;
-  <a href="https://chat-application-eight-flame.vercel.app/"><img src="assets/live-demo-button.svg" alt="Open the Real-Time Chat live demo"></a>
+  <a href="https://chat-application-eight-flame.vercel.app/"><img src="assets/buttons/chat-live.svg" alt="Open the Real-Time Chat live demo"></a>
 </p>
 
 - **Problem:** Make one-to-one conversations available instantly and keep their history beyond a browser session.

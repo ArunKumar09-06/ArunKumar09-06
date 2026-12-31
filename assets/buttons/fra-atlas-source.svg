@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="48" viewBox="0 0 192 48" role="img" aria-labelledby="title desc">
+  <title id="title">FRA Atlas source repository</title>
+  <desc id="desc">A navy project button with a sky-blue claim-file mark, labeled FRA Atlas source repository.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="190" height="46" rx="13" fill="#0b1429" stroke="url(#edge)" stroke-width="2"/>
+  <circle cx="25" cy="24" r="15" fill="#38bdf8" fill-opacity=".14"/>
+  <path d="M19 16h9l4 4v12H19zM28 16v5h4M22 25h7M22 29h7" fill="none" stroke="#7dd3fc" stroke-width="1.7" stroke-linejoin="round"/>
+  <text x="49" y="20" fill="#7dd3fc" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">FRA ATLAS</text>
+  <text x="49" y="34" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing=".5">SOURCE REPO</text>
+  <path d="M166 17h11v14h-11zM169 21h5M169 25h5M169 28h3" fill="none" stroke="#bae6fd" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

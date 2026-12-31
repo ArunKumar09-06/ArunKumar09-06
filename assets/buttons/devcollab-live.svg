@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="48" viewBox="0 0 192 48" role="img" aria-labelledby="title desc">
+  <title id="title">DevCollab live demo</title>
+  <desc id="desc">A navy and violet project button with an external-link mark, labeled DevCollab live demo.</desc>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="190" height="46" rx="13" fill="#0b1429" stroke="url(#edge)" stroke-width="2"/>
+  <circle cx="25" cy="24" r="15" fill="#8b5cf6" fill-opacity=".18"/>
+  <rect x="18" y="17" width="8" height="7" rx="1.5" fill="none" stroke="#c4b5fd" stroke-width="1.6"/>
+  <rect x="25" y="25" width="8" height="7" rx="1.5" fill="none" stroke="#c4b5fd" stroke-width="1.6"/>
+  <path d="M26 21h3v4" fill="none" stroke="#c4b5fd" stroke-width="1.6"/>
+  <text x="49" y="20" fill="#c4b5fd" font-family="Segoe UI,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">DEVCOLLAB</text>
+  <text x="49" y="34" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing=".5">OPEN LIVE DEMO</text>
+  <path d="M166 29 178 17m-9 0h9v9" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
