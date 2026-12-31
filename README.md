@@ -6,12 +6,11 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jinde-arun-kumar-6651a2287"><img src="assets/buttons/linkedin.svg" alt="Connect with Jinde on LinkedIn"></a>
-  &nbsp;
+  <br>
   <a href="https://github.com/ArunKumar09-06"><img src="assets/buttons/github.svg" alt="Visit Jinde’s GitHub profile"></a>
-</p>
-<p align="center">
+  <br>
   <a href="https://leetcode.com/u/ArunKumar0908/"><img src="assets/buttons/leetcode.svg" alt="Visit Jinde’s LeetCode profile"></a>
-  &nbsp;
+  <br>
   <a href="mailto:jindearunkumar6@gmail.com"><img src="assets/buttons/email.svg" alt="Email Jinde Arun Kumar"></a>
 </p>
 </div>
@@ -210,17 +209,15 @@ I’m open to **Software Development Engineering internships**, **backend develo
 
 <p align="center">
   <a href="mailto:jindearunkumar6@gmail.com"><img src="assets/buttons/email.svg" alt="Email Jinde Arun Kumar"></a>
-  &nbsp;
+  <br>
   <a href="https://www.linkedin.com/in/jinde-arun-kumar-6651a2287"><img src="assets/buttons/linkedin.svg" alt="Connect with Jinde on LinkedIn"></a>
-</p>
-<p align="center">
+  <br>
   <a href="https://github.com/ArunKumar09-06"><img src="assets/buttons/github.svg" alt="Visit Jinde’s GitHub profile"></a>
-  &nbsp;
+  <br>
   <a href="https://leetcode.com/u/ArunKumar0908/"><img src="assets/buttons/leetcode.svg" alt="Visit Jinde’s LeetCode profile"></a>
-</p>
-<p align="center">
+  <br>
   <a href="https://www.codechef.com/users/arun_kumar09"><img src="assets/buttons/codechef.svg" alt="Visit Jinde’s CodeChef profile"></a>
-  &nbsp;
+  <br>
   <a href="https://www.hackerrank.com/profile/Arun_kumar0904"><img src="assets/buttons/hackerrank.svg" alt="Visit Jinde’s HackerRank profile"></a>
 </p>
 
